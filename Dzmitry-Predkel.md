@@ -1,5 +1,3 @@
-# Dzmitry Predkel
-
 **Senior Software Engineer**  
 dpredkel@gmail.com | +48 790 536 079 | [LinkedIn](http://www.linkedin.com/in/dzmitry-predkel) | [GitHub](http://www.github.com/dpredkel4gh)
 
